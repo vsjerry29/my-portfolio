@@ -30,7 +30,7 @@ const PROJECTS: Project[] = [
   imageRatio: 16 / 9,
   image: "/projects/auro-perfect-vision.webp",
   imageAlt: "Auro Perfect Vision eye wellness and therapy booking website",
-  url: "https://auro-perfect-vision.vercel.app/",
+  url: "https://auroperfectvision.com/",
 },
 
 {
