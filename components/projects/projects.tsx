@@ -19,18 +19,19 @@ type Project = {
 };
 
 const PROJECTS: Project[] = [
-  {
-  id: "auro-perfect-vision",
+  
+{
+  id: "auroville",
   icon: Globe,
-  iconLabel: "Auro Perfect Vision",
-  title: "Auro Perfect Vision",
+  iconLabel: "Auroville",
+  title: "Auroville — A Place Still Becoming",
   description:
-    "A modern eye wellness and therapy booking platform featuring holistic vision care programmes, personalized therapy sessions, retreats, and a seamless online appointment experience.",
-  meta: "Next.js · React · Tailwind CSS · Booking System",
+    "An immersive interactive website blending hand-drawn illustrations, bold editorial typography, cinematic scroll animations, and an interactive atlas to explore Auroville through visual storytelling.",
+  meta: "React · Next.js · GSAP · Interactive Web Design",
   imageRatio: 16 / 9,
-  image: "/projects/auro-perfect-vision.webp",
-  imageAlt: "Auro Perfect Vision eye wellness and therapy booking website",
-  url: "https://auroperfectvision.com/",
+  image: "/projects/auroville.webp",
+  imageAlt: "Auroville interactive digital storytelling website",
+  url: "#",
 },
 
 {
@@ -45,6 +46,19 @@ const PROJECTS: Project[] = [
   image: "/projects/little-orbit.webp",
   imageAlt: "Little Orbit interactive 3D plush toy website",
   url: "https://little-orbit-liart.vercel.app/",
+},
+  {
+  id: "auro-perfect-vision",
+  icon: Globe,
+  iconLabel: "Auro Perfect Vision",
+  title: "Auro Perfect Vision",
+  description:
+    "A modern eye wellness and therapy booking platform featuring holistic vision care programmes, personalized therapy sessions, retreats, and a seamless online appointment experience.",
+  meta: "Next.js · React · Tailwind CSS · Booking System",
+  imageRatio: 16 / 9,
+  image: "/projects/auro-perfect-vision.webp",
+  imageAlt: "Auro Perfect Vision eye wellness and therapy booking website",
+  url: "https://auroperfectvision.com/",
 },
 {
     id: "psalt-studios",
