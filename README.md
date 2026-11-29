@@ -243,3 +243,5 @@ The template includes:
 ## License
 
 This template is free to use in personal and commercial projects. You may not resell or redistribute the template itself.
+#   2 4 - H O U R S  
+ 
