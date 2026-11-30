@@ -31,7 +31,7 @@ const PROJECTS: Project[] = [
   imageRatio: 16 / 9,
   image: "/projects/auroville.webp",
   imageAlt: "Auroville interactive digital storytelling website",
-  url: "#",
+  url: "https://auroville-teal.vercel.app/",
 },
 
 {
