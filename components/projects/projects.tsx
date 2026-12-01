@@ -33,20 +33,20 @@ const PROJECTS: Project[] = [
   imageAlt: "Auroville interactive digital storytelling website",
   url: "https://auroville-teal.vercel.app/",
 },
-
 {
-  id: "little-orbit",
+  id: "a-day-on-earth",
   icon: Globe,
-  iconLabel: "Little Orbit",
-  title: "Little Orbit",
+  iconLabel: "A Day on Earth",
+  title: "A Day on Earth",
   description:
-    "An immersive 3D plush toy website featuring interactive characters, real-time customization, playful animations, and a dreamy cosmic experience.",
-  meta: "React · Three.js · WebGL · GSAP",
+    "An immersive digital experience exploring Earth's 24-hour cycle through cinematic landscapes, scroll-driven storytelling, dynamic day-to-night transitions, and an interactive timeline.",
+  meta: "Interactive Web Design · Scroll Animation · Visual Storytelling",
   imageRatio: 16 / 9,
-  image: "/projects/little-orbit.webp",
-  imageAlt: "Little Orbit interactive 3D plush toy website",
-  url: "https://little-orbit-liart.vercel.app/",
+  image: "/projects/a-day-on-earth.webp",
+  imageAlt: "A Day on Earth cinematic interactive website",
+  url: "https://24hours-dawn.vercel.app/",
 },
+
   {
   id: "auro-perfect-vision",
   icon: Globe,
@@ -59,6 +59,19 @@ const PROJECTS: Project[] = [
   image: "/projects/auro-perfect-vision.webp",
   imageAlt: "Auro Perfect Vision eye wellness and therapy booking website",
   url: "https://auroperfectvision.com/",
+},
+{
+  id: "little-orbit",
+  icon: Globe,
+  iconLabel: "Little Orbit",
+  title: "Little Orbit",
+  description:
+    "An immersive 3D plush toy website featuring interactive characters, real-time customization, playful animations, and a dreamy cosmic experience.",
+  meta: "React · Three.js · WebGL · GSAP",
+  imageRatio: 16 / 9,
+  image: "/projects/little-orbit.webp",
+  imageAlt: "Little Orbit interactive 3D plush toy website",
+  url: "https://little-orbit-liart.vercel.app/",
 },
 {
     id: "psalt-studios",
@@ -181,7 +194,7 @@ export function Projects({
           </FadeIn>
         ) : null}
 
-        <div className="columns-1 gap-6 md:columns-2 md:gap-7">
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-2 md:gap-7">
           {items.map((project, index) => (
             <ProjectCard
               key={project.id}
@@ -222,7 +235,7 @@ function ProjectCard({
   return (
     <FadeIn
       delay={Math.min(index * 0.06, 0.3)}
-      className="mb-6 break-inside-avoid md:mb-7"
+      className="min-w-0"
     >
       <a
         href={project.url}
