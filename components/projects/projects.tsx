@@ -60,19 +60,20 @@ const PROJECTS: Project[] = [
   imageAlt: "Auro Perfect Vision eye wellness and therapy booking website",
   url: "https://auroperfectvision.com/",
 },
-{
-  id: "little-orbit",
+  {
+  id: "iris",
   icon: Globe,
-  iconLabel: "Little Orbit",
-  title: "Little Orbit",
+  iconLabel: "IRIS",
+  title: "IRIS",
   description:
-    "An immersive 3D plush toy website featuring interactive characters, real-time customization, playful animations, and a dreamy cosmic experience.",
-  meta: "React · Three.js · WebGL · GSAP",
+    "An immersive iris photography website featuring detailed 3D visuals, interactive animations, cinematic transitions, and a premium user experience.",
+  meta: "Next.js · Three.js · GSAP · WebGL",
   imageRatio: 16 / 9,
-  image: "/projects/little-orbit.webp",
-  imageAlt: "Little Orbit interactive 3D plush toy website",
-  url: "https://little-orbit-liart.vercel.app/",
+  image: "/projects/iris.webp",
+  imageAlt: "IRIS immersive photography website",
+  url: "https://irisique.vercel.app/",
 },
+
 {
     id: "psalt-studios",
     icon: Monitor,
@@ -86,6 +87,19 @@ const PROJECTS: Project[] = [
     imageAlt: "PSalt Studios website",
     url: "https://psaltstudios.com/",
   },
+  {
+  id: "little-orbit",
+  icon: Globe,
+  iconLabel: "Little Orbit",
+  title: "Little Orbit",
+  description:
+    "An immersive 3D plush toy website featuring interactive characters, real-time customization, playful animations, and a dreamy cosmic experience.",
+  meta: "React · Three.js · WebGL · GSAP",
+  imageRatio: 16 / 9,
+  image: "/projects/little-orbit.webp",
+  imageAlt: "Little Orbit interactive 3D plush toy website",
+  url: "https://little-orbit-liart.vercel.app/",
+},
 {
   
 id: "chicken-biriyani-3d",
@@ -100,19 +114,7 @@ image: "/projects/chicken-biriyani-3d.webp",
 imageAlt: "Chicken Biriyani 3D interactive website",
 url: "https://chicken-biriyani-3d.vercel.app/",
 },
-  {
-  id: "iris",
-  icon: Globe,
-  iconLabel: "IRIS",
-  title: "IRIS",
-  description:
-    "An immersive iris photography website featuring detailed 3D visuals, interactive animations, cinematic transitions, and a premium user experience.",
-  meta: "Next.js · Three.js · GSAP · WebGL",
-  imageRatio: 16 / 9,
-  image: "/projects/iris.webp",
-  imageAlt: "IRIS immersive photography website",
-  url: "https://irisique.vercel.app/",
-},
+
   {
     id: "duffy-boats",
     icon: Globe,
